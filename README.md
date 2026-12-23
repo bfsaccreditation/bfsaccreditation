@@ -1,16 +1,14 @@
-## Hi there 👋
+<p align="center">
+  <img src="https://bureauoffitness.org/bfs_logo.png" width="120" alt="Bureau of Fitness Standards seal">
+</p>
 
-<!--
-**bfsaccreditation/bfsaccreditation** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Bureau of Fitness Standards (BFS)
 
-Here are some ideas to get you started:
+Independent certification and accreditation body for fitness professionals.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Website: [bureauoffitness.org](https://bureauoffitness.org)
+- Standards and policy documents: [github.com/bfsaccreditation/bfs-standards](https://github.com/bfsaccreditation/bfs-standards)
+- Zenodo record: [zenodo.org/records/24663061](https://zenodo.org/records/24663061) (DOI [10.5281/zenodo.24663061](https://doi.org/10.5281/zenodo.24663061))
+- Links: [linktr.ee/bfsaccreditation](https://linktr.ee/bfsaccreditation)
+
+Contact: [secretariat@bureauoffitness.org](mailto:secretariat@bureauoffitness.org)
